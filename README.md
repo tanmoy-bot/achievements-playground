@@ -1,2 +1,3 @@
 # achievements-playground
-Sandbox repo for practicing the GitHub PR and issue workflow
+
+A sandbox repo for practicing the GitHub pull request and issue workflow.
